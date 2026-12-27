@@ -1,0 +1,6 @@
+Aplicación web Predicción de Lactosuero.
+
+Para probarla: descomprime el ZIP y abre index.html en un navegador moderno.
+Para publicarla con un enlace: sube los tres archivos (index.html, app.js y model-data.js) a un repositorio GitHub y activa Settings > Pages > Deploy from a branch > main > /(root) > Save.
+
+Aviso: el modelo usa datos sintéticos; valida con datos reales antes de tomar decisiones operativas.

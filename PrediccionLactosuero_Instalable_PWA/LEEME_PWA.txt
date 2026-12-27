@@ -1,0 +1,24 @@
+APLICACIÓN PWA: PREDICCIÓN DE LACTOSUERO
+
+Esta versión está preparada para instalarse como aplicación web progresiva (PWA).
+
+PUBLICACIÓN:
+1. Sube el contenido de esta carpeta a un repositorio de GitHub.
+2. En GitHub, abre Settings > Pages.
+3. En Build and deployment, elige Deploy from a branch.
+4. Selecciona la rama main y la carpeta /(root); guarda.
+5. Espera a que GitHub Pages publique el sitio. La dirección será similar a:
+   https://USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
+
+INSTALACIÓN:
+- Android/Chrome: abre la dirección HTTPS y usa "Instalar aplicación" o "Añadir a pantalla de inicio".
+- iPhone/Safari: abre la dirección, pulsa Compartir y elige "Añadir a pantalla de inicio".
+
+CÓDIGO QR:
+Cuando tengas la dirección pública HTTPS, crea un QR que contenga esa dirección. Al escanearlo, las personas abrirán la aplicación y podrán instalarla.
+
+IMPORTANTE:
+- No se puede crear un QR definitivo hasta tener la dirección pública de la aplicación.
+- La instalación PWA requiere HTTPS (o localhost para pruebas).
+- El service worker almacena los archivos principales para permitir abrir la app sin conexión después de la primera visita.
+- El modelo incluido utiliza datos sintéticos. Valida con datos reales antes de tomar decisiones operativas.
